@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Clone",
+  "description": "Static YouTube Clone homepage migrated to run on Node.js and Express.",
+  "requestFramePermissions": []
+}
